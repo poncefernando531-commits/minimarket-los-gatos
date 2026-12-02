@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es-EC">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101012">
+    <meta name="description" content="Mi perfil de Minimarket Los Gatos, el minimarket familiar de San Gabriel, Carchi.">
+    <title>Mi perfil · Minimarket Los Gatos</title>
+    <link rel="icon" href="imagenes/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="pantallas.css">
+    <script defer src="productos.js"></script>
+    <script defer src="estado.js"></script>
+    <script defer src="iconos.js"></script>
+    <script defer src="interfaz.js"></script>
+    <script defer src="cuenta.js"></script>
+  </head>
+  <body data-page="cuenta">
+    <div id="cabecera"></div>
+    <main id="contenido">
+      <header class="screen-heading wrap">
+        <a class="back-link" data-back href="index.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-back"></use></svg> Inicio</a>
+        <h1>Mi perfil</h1>
+        <p>Tu punto de partida para gestionar tus compras y preferencias.</p>
+      </header><nav id="menu-personal" class="personal-menu wrap" aria-label="Mi espacio"></nav>
+      <section class="wrap screen-body">
+        <div class="profile-banner"><div class="profile-avatar" id="profile-initial"></div><div class="profile-identity">
+          <h2 id="profile-greeting"></h2><p id="profile-description"></p>
+          <a href="catalogo.html" id="preferred-category" class="text-link" hidden></a></div>
+          <a class="button outline" href="editar-perfil.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-edit"></use></svg> Editar perfil</a></div>
+        <div id="login-actions" class="login-actions"><a class="button primary" href="ingresar.html">Iniciar sesión</a>
+          <a class="text-link" href="registro.html">Crear cuenta de prueba</a></div>
+        <div class="account-stats">
+          <a href="favoritos.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-heart"></use></svg><b id="favorite-count">0</b><span>Favoritos</span></a>
+          <a href="listas.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-list"></use></svg><b id="lists-count">0</b><span>Listas guardadas</span></a>
+          <a href="pedidos.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-receipt"></use></svg><b id="orders-count">0</b><span>Pedidos de prueba</span></a>
+        </div>
+        <button type="button" class="text-button" id="logout" hidden><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-logout"></use></svg> Cerrar sesión</button>
+      </section>
+    </main>
+    <div id="pie"></div>
+    <noscript><p class="noscript">Activa JavaScript para navegar por el catálogo y usar el prototipo.</p></noscript>
+  </body>
+</html>

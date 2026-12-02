@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es-EC">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101012">
+    <meta name="description" content="Inicio de Minimarket Los Gatos, el minimarket familiar de San Gabriel, Carchi.">
+    <title>Inicio · Minimarket Los Gatos</title>
+    <link rel="icon" href="imagenes/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="pantallas.css">
+    <script defer src="productos.js"></script>
+    <script defer src="estado.js"></script>
+    <script defer src="iconos.js"></script>
+    <script defer src="interfaz.js"></script>
+    <script defer src="tienda.js"></script>
+  </head>
+  <body data-page="index">
+    <div id="cabecera"></div>
+    <main id="contenido">
+      <section class="wrap hero" aria-label="Minimarket Los Gatos">
+        <div class="hero-copy">
+          <p class="eyebrow hero-place"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-store"></use></svg> Minimarket Los Gatos</p>
+          <h1 id="hero-title">Tu compra<br><em>de cada día.</em></h1>
+          <p id="hero-description">Desde la leche del desayuno hasta el arroz del almuerzo. Arma tu lista con los productos de nuestro minimarket familiar.</p>
+          <div class="button-row">
+            <a class="button primary" href="catalogo.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bag"></use></svg> Explorar catálogo</a>
+            <a class="button outline" href="categorias.html">Ver categorías</a>
+          </div>
+        </div>
+        <div class="hero-stage">
+          <div class="hero-circle" aria-hidden="true"></div>
+          <img id="hero-image" class="hero-image" src="imagenes/leche-parmalat.png" alt="Leche entera Parmalat" width="1500" height="1500" fetchpriority="high">
+          <div class="hero-product">
+            <div><span id="hero-brand">Parmalat · 900 ml</span><a id="hero-product-link" href="producto.html?id=leche">Leche entera</a></div>
+            <b id="hero-price">$1,25</b>
+            <button class="round-add" id="hero-add" data-add="leche" aria-label="Agregar leche entera al carrito"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-plus"></use></svg></button>
+          </div>
+          <div class="hero-selector" role="group" aria-label="Elegir producto de portada">
+            <button data-slide="0" class="active" aria-pressed="true">Leche</button>
+            <button data-slide="1" aria-pressed="false">Arroz</button>
+            <button data-slide="2" aria-pressed="false">Papas</button>
+          </div>
+        </div>
+      </section>
+      <nav class="home-shortcuts" aria-label="Mis compras"><div class="wrap">
+        <a href="favoritos.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-heart"></use></svg> Mis favoritos</a>
+        <a href="listas.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-list"></use></svg> Mis listas de compras</a>
+        <a href="pedidos.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-receipt"></use></svg> Mis pedidos</a>
+      </div></nav>
+      <section class="wrap home-categories">
+        <div class="section-heading"><h2>¿Qué necesitas hoy?</h2><a class="text-link" href="categorias.html">Ver categorías</a></div>
+        <div class="quick-categories" id="quick-categories"></div>
+      </section>
+      <section class="wrap home-products">
+        <div class="section-heading"><h2>Productos destacados</h2><a class="text-link" href="catalogo.html">Ver catálogo</a></div>
+        <div class="product-grid" id="featured-products"></div>
+      </section>
+    </main>
+    <div id="pie"></div>
+    <noscript><p class="noscript">Activa JavaScript para navegar por el catálogo y usar el prototipo.</p></noscript>
+  </body>
+</html>

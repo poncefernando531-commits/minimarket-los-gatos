@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es-EC">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101012">
+    <meta name="description" content="Ofertas de Minimarket Los Gatos, el minimarket familiar de San Gabriel, Carchi.">
+    <title>Ofertas · Minimarket Los Gatos</title>
+    <link rel="icon" href="imagenes/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="pantallas.css">
+    <script defer src="productos.js"></script>
+    <script defer src="estado.js"></script>
+    <script defer src="iconos.js"></script>
+    <script defer src="interfaz.js"></script>
+    <script defer src="tienda.js"></script>
+  </head>
+  <body data-page="ofertas">
+    <div id="cabecera"></div>
+    <main id="contenido">
+      <header class="screen-heading wrap">
+        <a class="back-link" data-back href="index.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-back"></use></svg> Inicio</a>
+        <h1>Ofertas</h1>
+        <p>Compara el precio anterior y el precio de muestra de cada producto.</p>
+      </header>
+      <section class="wrap catalog-section" data-collection="offers" aria-label="Productos">
+        <div class="catalog-controls">
+          <label class="catalog-search"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg>
+            <input type="search" id="catalog-search" aria-label="Buscar en esta sección" placeholder="Producto, marca o categoría" maxlength="90">
+          </label>
+          <label class="sort-label"><span>Ordenar por</span>
+            <select id="sort">
+              <option value="featured">Selección Los Gatos</option>
+              <option value="price-up">Menor precio</option><option value="price-down">Mayor precio</option>
+              <option value="name">Nombre A–Z</option>
+            </select>
+          </label>
+        </div>
+        <div id="category-filters" class="category-filters" aria-label="Filtrar por categoría"></div>
+        <div class="results-bar"><p id="result-count" role="status"></p>
+          <button class="text-button" id="clear-filters" hidden>Limpiar filtros</button>
+          <span class="reference-pill">Precios referenciales · USD</span>
+        </div>
+        <div class="product-grid" id="products"></div>
+        <div class="empty-state" id="empty" hidden><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg>
+          <h2>Sin resultados</h2><p>Prueba otra palabra o quita los filtros.</p>
+          <button class="button primary" id="reset-empty">Limpiar filtros</button>
+        </div>
+      </section>
+    </main>
+    <div id="pie"></div>
+    <noscript><p class="noscript">Activa JavaScript para navegar por el catálogo y usar el prototipo.</p></noscript>
+  </body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es-EC">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101012">
+    <meta name="description" content="Mi carrito de Minimarket Los Gatos, el minimarket familiar de San Gabriel, Carchi.">
+    <title>Mi carrito · Minimarket Los Gatos</title>
+    <link rel="icon" href="imagenes/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="pantallas.css">
+    <script defer src="productos.js"></script>
+    <script defer src="estado.js"></script>
+    <script defer src="iconos.js"></script>
+    <script defer src="interfaz.js"></script>
+    <script defer src="compras.js"></script>
+  </head>
+  <body data-page="carrito">
+    <div id="cabecera"></div>
+    <main id="contenido">
+      <header class="screen-heading wrap">
+        <a class="back-link" data-back href="catalogo.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-back"></use></svg> Catálogo</a>
+        <h1>Mi carrito</h1>
+        <p>Ajusta las cantidades y elige si quieres guardar la lista o programar un retiro de prueba.</p>
+      </header>
+      <section id="cart-content" class="wrap screen-body" aria-label="Productos en el carrito"></section>
+      <dialog id="clear-dialog" class="confirm-dialog" aria-labelledby="dialog-title">
+        <h2 id="dialog-title">¿Vaciar tu carrito?</h2><p>Se quitarán todos los productos del carrito actual.</p>
+        <form method="dialog" class="button-row"><button class="button outline" value="cancelar" autofocus>Conservar productos</button>
+          <button class="button primary" value="vaciar" data-clear-confirm>Vaciar carrito</button></form>
+      </dialog>
+    </main>
+    <div id="pie"></div>
+    <noscript><p class="noscript">Activa JavaScript para navegar por el catálogo y usar el prototipo.</p></noscript>
+  </body>
+</html>

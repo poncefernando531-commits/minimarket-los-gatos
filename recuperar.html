@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es-EC">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101012">
+    <meta name="description" content="Recuperar contraseña de Minimarket Los Gatos, el minimarket familiar de San Gabriel, Carchi.">
+    <title>Recuperar contraseña · Minimarket Los Gatos</title>
+    <link rel="icon" href="imagenes/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="pantallas.css">
+    <script defer src="productos.js"></script>
+    <script defer src="estado.js"></script>
+    <script defer src="iconos.js"></script>
+    <script defer src="interfaz.js"></script>
+    <script defer src="cuenta.js"></script>
+  </head>
+  <body data-page="recuperar">
+    <div id="cabecera"></div>
+    <main id="contenido">
+      <div class="wrap back-row"><a class="back-link" data-back href="cuenta.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-back"></use></svg> Mi espacio</a></div>
+      <section class="wrap auth-layout screen-body">
+        <div class="auth-copy">
+          <div class="auth-mark"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-lock"></use></svg></div>
+          <h1>Recuperar contraseña</h1><p>Usa el código que recibiste al registrarte. Podrás elegir una nueva contraseña y recibirás un código de reemplazo.</p>
+          <div class="auth-location"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg> San Gabriel · Carchi</div>
+        </div>
+        <div><form class="form-card access-card" id="access-form" method="post">
+          <h2>Restablece tu acceso</h2>
+          <label for="email">Correo de prueba</label>
+            <input type="email" id="email" name="correo" autocomplete="username" maxlength="120" placeholder="nombre@ejemplo.com" required><label for="code">Código de recuperación</label>
+            <input id="code" name="codigo" autocomplete="off" autocapitalize="characters" spellcheck="false"
+              placeholder="XXXX-XXXX-XXXX-XXXX" maxlength="32" required><label for="password">Nueva contraseña de al menos 8 caracteres</label>
+            <div class="password-field"><input type="password" id="password" name="clave" autocomplete="new-password"
+                minlength="8" maxlength="128" required>
+              <button type="button" data-show-password="password" aria-label="Mostrar nueva contraseña de al menos 8 caracteres" aria-pressed="false"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-eye"></use></svg></button>
+            </div><label for="repeat">Confirmar contraseña</label>
+            <div class="password-field"><input type="password" id="repeat" name="confirmar" autocomplete="new-password"
+                minlength="8" maxlength="128" required>
+              <button type="button" data-show-password="repeat" aria-label="Mostrar confirmar contraseña" aria-pressed="false"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-eye"></use></svg></button>
+            </div>
+          <p id="form-error" class="form-error" role="alert" tabindex="-1" hidden></p>
+          <button class="button primary full-width" type="submit">Guardar nueva contraseña</button>
+          <div class="auth-links"><a href="ingresar.html">Volver al inicio de sesión</a></div>
+        </form><section class="form-card recovery-result" id="access-result" aria-labelledby="result-title" hidden>
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-circleCheck"></use></svg><h2 id="result-title" tabindex="-1">Contraseña actualizada</h2>
+            <p>Guarda este código para recuperar tu cuenta de prueba en este navegador.</p>
+            <output id="recovery-key" aria-label="Código de recuperación"></output>
+            <button class="button outline" type="button" id="copy-key"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg> Copiar código</button>
+            <a class="button primary" href="ingresar.html">Iniciar sesión</a></section></div>
+      </section>
+    </main>
+    <div id="pie"></div>
+    <noscript><p class="noscript">Activa JavaScript para navegar por el catálogo y usar el prototipo.</p></noscript>
+  </body>
+</html>

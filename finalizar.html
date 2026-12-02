@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es-EC">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101012">
+    <meta name="description" content="Guardar lista de Minimarket Los Gatos, el minimarket familiar de San Gabriel, Carchi.">
+    <title>Guardar lista · Minimarket Los Gatos</title>
+    <link rel="icon" href="imagenes/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="pantallas.css">
+    <script defer src="productos.js"></script>
+    <script defer src="estado.js"></script>
+    <script defer src="iconos.js"></script>
+    <script defer src="interfaz.js"></script>
+    <script defer src="compras.js"></script>
+  </head>
+  <body data-page="finalizar">
+    <div id="cabecera"></div>
+    <main id="contenido">
+      <header class="screen-heading wrap">
+        <a class="back-link" data-back href="carrito.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-back"></use></svg> Volver al carrito</a>
+        <h1>Guardar mi lista</h1>
+        <p>Ponle un nombre a esta compra para repetirla otro día. Los productos seguirán en tu carrito.</p>
+      </header>
+      <section class="wrap screen-body">
+        <div id="checkout-empty" hidden></div>
+        <div class="cart-layout" id="checkout-layout">
+          <form class="form-card" id="checkout-form">
+            <h2>Datos de la lista</h2>
+            <label for="list-name">Nombre de la lista</label>
+            <input id="list-name" name="nombre" placeholder="Por ejemplo, compra de la semana" maxlength="60" required>
+            <label for="list-note">Recordatorio <span>(opcional)</span></label>
+            <textarea id="list-note" name="nota" maxlength="500" placeholder="¿Hay algo que quieras recordar?"></textarea>
+            <div class="form-actions"><button class="button primary" type="submit"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-list"></use></svg> Guardar lista</button>
+              <a class="text-link" href="carrito.html">Revisar carrito</a></div>
+          </form>
+          <div id="checkout-summary"></div>
+        </div>
+      </section>
+    </main>
+    <div id="pie"></div>
+    <noscript><p class="noscript">Activa JavaScript para navegar por el catálogo y usar el prototipo.</p></noscript>
+  </body>
+</html>

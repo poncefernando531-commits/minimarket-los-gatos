@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es-EC">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101012">
+    <meta name="description" content="Configuración de Minimarket Los Gatos, el minimarket familiar de San Gabriel, Carchi.">
+    <title>Configuración · Minimarket Los Gatos</title>
+    <link rel="icon" href="imagenes/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="pantallas.css">
+    <script defer src="productos.js"></script>
+    <script defer src="estado.js"></script>
+    <script defer src="iconos.js"></script>
+    <script defer src="interfaz.js"></script>
+    <script defer src="cuenta.js"></script>
+  </head>
+  <body data-page="configuracion">
+    <div id="cabecera"></div>
+    <main id="contenido">
+      <header class="screen-heading wrap">
+        <a class="back-link" data-back href="cuenta.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-back"></use></svg> Mi espacio</a>
+        <h1>Configuración</h1>
+        <p>Ajusta cómo se muestra el sitio en este navegador.</p>
+      </header><nav id="menu-personal" class="personal-menu wrap" aria-label="Mi espacio"></nav>
+      <section class="wrap screen-body"><form class="form-card settings-card narrow" id="settings-form">
+        <h2>Preferencias de visualización</h2>
+        <label class="setting-row" for="compact"><span><b>Catálogo compacto</b>
+          <small>Reduce el tamaño de las fotos para ver más productos al recorrer el catálogo.</small></span>
+          <input type="checkbox" id="compact"></label>
+        <label class="setting-row" for="motion-off"><span><b>Reducir movimiento</b>
+          <small>Desactiva las animaciones y el desplazamiento suave entre secciones.</small></span>
+          <input type="checkbox" id="motion-off"></label>
+        <p id="form-error" class="form-error" role="alert" tabindex="-1" hidden></p>
+        <div class="form-actions"><button class="button primary" type="submit">Guardar preferencias</button>
+          <a class="text-link" href="catalogo.html">Ver catálogo</a></div>
+        <p role="status" id="settings-result" class="form-footnote" hidden>Preferencias aplicadas en este dispositivo.</p>
+      </form></section>
+    </main>
+    <div id="pie"></div>
+    <noscript><p class="noscript">Activa JavaScript para navegar por el catálogo y usar el prototipo.</p></noscript>
+  </body>
+</html>
